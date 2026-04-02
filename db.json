@@ -1,0 +1,34 @@
+{
+  "biodata": [
+    {
+      "id": 1,
+      "nama": "John",
+      "email": "john@gmail.com",
+      "phone": "12345678"
+    },
+    {
+      "nama": "arnot",
+      "email": "arnot@gmail.com",
+      "phone": "0897888",
+      "id": 2
+    },
+    {
+      "nama": "indah",
+      "email": "indah@gmail.com",
+      "phone": "12345678",
+      "id": 3
+    },
+    {
+      "nama": "lupita",
+      "email": "lupita@gmail.com",
+      "phone": "1312031230",
+      "id": 4
+    },
+    {
+      "nama": "kocak",
+      "email": "kocak@gmail.com",
+      "phone": "08988",
+      "id": 5
+    }
+  ]
+}
